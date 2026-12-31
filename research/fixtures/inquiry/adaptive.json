@@ -1,0 +1,58 @@
+{
+  "schema": "epg-inquiry/1",
+  "histories": [
+    {
+      "id": "world-a",
+      "target": "A",
+      "answers": {
+        "gate": "left",
+        "left": 0,
+        "right": 0
+      }
+    },
+    {
+      "id": "world-b",
+      "target": "B",
+      "answers": {
+        "gate": "left",
+        "left": 1,
+        "right": 0
+      }
+    },
+    {
+      "id": "world-c",
+      "target": "C",
+      "answers": {
+        "gate": "right",
+        "left": 0,
+        "right": 0
+      }
+    },
+    {
+      "id": "world-d",
+      "target": "D",
+      "answers": {
+        "gate": "right",
+        "left": 0,
+        "right": 1
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "gate",
+      "label": "Determine the relevant branch",
+      "cost": 1
+    },
+    {
+      "id": "left",
+      "label": "Resolve the left branch",
+      "cost": 1
+    },
+    {
+      "id": "right",
+      "label": "Resolve the right branch",
+      "cost": 1
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the v1.2 manuscript. The Zenodo DOI is reserved and becomes registered when the deposit is published."
+title: "The Epistemic Provenance Gap: When does screening shared sources reduce false acceptance?"
+authors:
+  - family-names: Fani
+    given-names: Aria
+    orcid: "https://orcid.org/0009-0006-0047-9623"
+version: "1.2"
+date-released: 2026-12-31
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25822084"
+    description: "Reserved Zenodo deposit DOI; registration follows publication."
+repository-code: "https://github.com/aixaria0/epg-research"
+type: software
+preferred-citation:
+  type: article
+  title: "The Epistemic Provenance Gap: When does screening shared sources reduce false acceptance?"
+  authors:
+    - family-names: Fani
+      given-names: Aria
+      orcid: "https://orcid.org/0009-0006-0047-9623"
+  year: 2026
+  doi: "10.5281/zenodo.25822084"
+  notes: "Manuscript dated 28 December 2026; companion public release date 31 December 2026. DOI reserved before publication; not peer-reviewed by this deposit."

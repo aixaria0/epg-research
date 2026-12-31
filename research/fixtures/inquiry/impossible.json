@@ -1,0 +1,33 @@
+{
+  "schema": "epg-inquiry/1",
+  "histories": [
+    {
+      "id": "world-a",
+      "target": "A",
+      "answers": {
+        "report": "same",
+        "check": true
+      }
+    },
+    {
+      "id": "world-b",
+      "target": "B",
+      "answers": {
+        "report": "same",
+        "check": true
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "report",
+      "label": "Inspect the report",
+      "cost": 1
+    },
+    {
+      "id": "check",
+      "label": "Run the available check",
+      "cost": 1
+    }
+  ]
+}

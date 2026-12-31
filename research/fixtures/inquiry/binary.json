@@ -1,0 +1,26 @@
+{
+  "schema": "epg-inquiry/1",
+  "histories": [
+    {
+      "id": "record-a",
+      "target": "A",
+      "answers": {
+        "read": 0
+      }
+    },
+    {
+      "id": "record-b",
+      "target": "B",
+      "answers": {
+        "read": 1
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "read",
+      "label": "Read the retained observation",
+      "cost": 2
+    }
+  ]
+}

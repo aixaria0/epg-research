@@ -1,0 +1,29 @@
+{
+  "schema": "epg-inquiry/1",
+  "histories": [
+    {
+      "id": "world-a",
+      "target": 0,
+      "answers": {
+        "read": 0
+      }
+    },
+    {
+      "id": "world-b",
+      "target": 1,
+      "answers": {
+        "read": 1
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "read",
+      "label": "Read the retained observation",
+      "cost": 1
+    }
+  ],
+  "observed": {
+    "read": 2
+  }
+}

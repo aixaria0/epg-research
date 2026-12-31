@@ -1,0 +1,329 @@
+{
+  "project": "epg-research",
+  "author": "Aria Fani",
+  "manuscript_version": "1.2",
+  "scope": "Clean public export; no private working repository or history; all original ZIP and PDF bytes preserved.",
+  "source_subset_revision": "5a087bbd2c30801b95181592260aa4c31d684010",
+  "presentation_revision_recorded_in_archive": "7c67fdfc1ac940dbfcf7d40084670ba246e33ecc",
+  "rights": {
+    "manuscript": "CC BY-NC 4.0",
+    "original software": "PolyForm Noncommercial 1.0.0",
+    "third-party": "original terms retained"
+  },
+  "local_checks": {
+    "original_reproduce": "162/162 no skips; source hashes; independent reference; five mutation detections",
+    "lean": "Retained original evidence; not re-run here: pinned binary unavailable",
+    "public_interface": "9 computational checks, including 101 exact mixtures, finite inquiry cases, parity, quantum paths",
+    "http_subpath": "Entry point, all relative links/assets, PDF/ZIP, manifest, research modules and fixture retrieved byte-identically via local HTTP subpath. Real browser layout awaits public browser QA."
+  },
+  "selected_original_research_paths": [
+    {
+      "path": "research/LICENSE.md",
+      "sha256": "861f4d6aea9689b1ea0b6beb6b9ac5cf91ad663f6cff21919e2fa623e8753397",
+      "origin": "RC8 archive exact member: LICENSE.md"
+    },
+    {
+      "path": "research/LICENSES/PolyForm-Noncommercial-1.0.0.md",
+      "sha256": "c0ea4a896d2c8c394b29f9427589996db826cd501c512279ff0ed3ef48fabbe5",
+      "origin": "RC8 archive exact member: LICENSES/PolyForm-Noncommercial-1.0.0.md"
+    },
+    {
+      "path": "research/LICENSES/README.md",
+      "sha256": "b40a5102d647d80b138d08bdbbc988eded833e4555d4583451b7377e4601777e",
+      "origin": "RC8 archive exact member: LICENSES/README.md"
+    },
+    {
+      "path": "research/NOTICE",
+      "sha256": "fc2ca302a564b28fb53c21bf814aa181f7b4a161e4570c3b65aa338180de9346",
+      "origin": "RC8 archive exact member: NOTICE"
+    },
+    {
+      "path": "research/core/math.mjs",
+      "sha256": "875d18184d3997c74818f48375ff50f54a3c7f73747dfc18a90e67bfe85aa483",
+      "origin": "RC8 archive exact member: core/math.mjs"
+    },
+    {
+      "path": "research/docs/CERTIFICATE.md",
+      "sha256": "147ebca0c472b24c934a1b70d9398a9e8d7c371ffc38f21a31bb72e8278f34fd",
+      "origin": "RC8 archive exact member: docs/CERTIFICATE.md"
+    },
+    {
+      "path": "research/docs/INQUIRY.md",
+      "sha256": "423cd7783cd074309f3f2a5ae0fef4d9e3b2c9dd57c4f7fdf678a2b7eea7f0bf",
+      "origin": "RC8 archive exact member: docs/INQUIRY.md"
+    },
+    {
+      "path": "research/docs/INSTRUMENT.md",
+      "sha256": "61cf783c2257277d627801ccc9e4e6910a7f4c231001f1ea26df58b73e7ef885",
+      "origin": "RC8 archive exact member: docs/INSTRUMENT.md"
+    },
+    {
+      "path": "research/docs/PARITY_SHARP.md",
+      "sha256": "ce6246df8559a5520e813d0c184656de037c7b2caefdac8e303c9ea54bc74fc0",
+      "origin": "RC8 archive exact member: docs/PARITY_SHARP.md"
+    },
+    {
+      "path": "research/fixtures/inquiry/adaptive.json",
+      "sha256": "ce025530c9c0ab074a237e4d2dfe20d9f6a06083139f576eef08b8184080d805",
+      "origin": "RC8 archive exact member: fixtures/inquiry/adaptive.json"
+    },
+    {
+      "path": "research/fixtures/inquiry/binary.json",
+      "sha256": "560ea7d5c2d259ccdadfced7640861216045f881d16b3a215d372fbf352bc725",
+      "origin": "RC8 archive exact member: fixtures/inquiry/binary.json"
+    },
+    {
+      "path": "research/fixtures/inquiry/impossible.json",
+      "sha256": "767d0bc1558509ff9c3bd7bc9fad193a061b700e0768795c8345096c98e5b7aa",
+      "origin": "RC8 archive exact member: fixtures/inquiry/impossible.json"
+    },
+    {
+      "path": "research/fixtures/inquiry/inconsistent.json",
+      "sha256": "d3c6d3016bfca0274936b85ec3f97ea0f0a4d3798a3db1d411930893138f772f",
+      "origin": "RC8 archive exact member: fixtures/inquiry/inconsistent.json"
+    },
+    {
+      "path": "research/fixtures/inquiry/twin-calibration.json",
+      "sha256": "67ce8bf365880ca046676bb37148c0909d604591f19bf411198c24cf9d15d87c",
+      "origin": "RC8 archive exact member: fixtures/inquiry/twin-calibration.json"
+    },
+    {
+      "path": "research/fixtures/inquiry/xor.json",
+      "sha256": "db42ac379266a9dce188a9d5abcb864dfffa164caf57129d09eaecf48589de71",
+      "origin": "RC8 archive exact member: fixtures/inquiry/xor.json"
+    },
+    {
+      "path": "research/formal/Certificate.lean",
+      "sha256": "3dcecc672f9cfaed7ab692994731bd101d9e96d10345bb77bd71c77b3d299522",
+      "origin": "RC8 archive exact member: formal/Certificate.lean"
+    },
+    {
+      "path": "research/inquiry/adaptive.mjs",
+      "sha256": "127ef4e18be599a5170b0c0b2831f5a63da5731ede447a5de52e68385e888908",
+      "origin": "RC8 archive exact member: inquiry/adaptive.mjs"
+    },
+    {
+      "path": "research/inquiry/index.mjs",
+      "sha256": "eeabb8759d92609417e00731d8a5d4d841536960a30c9bbd6bc9bda7a0bfccde",
+      "origin": "RC8 archive exact member: inquiry/index.mjs"
+    },
+    {
+      "path": "research/inquiry/model.mjs",
+      "sha256": "b67cf6e704c3a2a4614e5ed22fbd268fb456b66050e9bfa361052f5210d15646",
+      "origin": "RC8 archive exact member: inquiry/model.mjs"
+    },
+    {
+      "path": "research/inquiry/nonadaptive.mjs",
+      "sha256": "fc3d76cc6b9c1ca77aecb7f6c7f5540c2ed159fa206f5de7bafea5efcc494fc9",
+      "origin": "RC8 archive exact member: inquiry/nonadaptive.mjs"
+    },
+    {
+      "path": "research/quantum/density.mjs",
+      "sha256": "0f296578e3edc1cc0f9b125a9bd90f9919325fc1b30afc52db453234817dba34",
+      "origin": "RC8 archive exact member: quantum/density.mjs"
+    },
+    {
+      "path": "research/quantum/instrument.mjs",
+      "sha256": "67f50bda98e6d673084579ec934969fd307efd2fe1db63ca910ab3a5cbd1a531",
+      "origin": "RC8 archive exact member: quantum/instrument.mjs"
+    },
+    {
+      "path": "research/research/certificate.mjs",
+      "sha256": "2dda7bb4a1c4f0e538ce553a463c931839425deb3e3c48f7b68a0e950551efbc",
+      "origin": "RC8 archive exact member: research/certificate.mjs"
+    },
+    {
+      "path": "research/research/parity-sharp.mjs",
+      "sha256": "e060770dbdbbcb4b33289005a9cc41f79aa03db80ac2391ec7cc19897be0014c",
+      "origin": "RC8 archive exact member: research/parity-sharp.mjs"
+    }
+  ],
+  "files": [
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 1068,
+      "sha256": "f2831d9c8fe7ed04e2aecbbc2eeb58d32d06576363f4fa9b7e3decbf653848b3"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 4563,
+      "sha256": "c0ea4a896d2c8c394b29f9427589996db826cd501c512279ff0ed3ef48fabbe5"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 366,
+      "sha256": "fc2ca302a564b28fb53c21bf814aa181f7b4a161e4570c3b65aa338180de9346"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4110,
+      "sha256": "a158b8d62295554f19b40444a3b5b3717de49a91268fc9c8a95767316d8d0e4b"
+    },
+    {
+      "path": "RIGHTS_AND_LICENSE.md",
+      "bytes": 1464,
+      "sha256": "7886ee4312b9c4b5b1ed94b570bfcf88eb9a5629b30c24344d560bcb082a00db"
+    },
+    {
+      "path": "deposit/EPG_v1.2_Aria_Fani.pdf",
+      "bytes": 227685,
+      "sha256": "7ebabce55293622571706c62f4218ca77a09c5a6acd217775628bead443c98b6"
+    },
+    {
+      "path": "deposit/EPG_v1.2_Reproducibility_Public.zip",
+      "bytes": 1506880,
+      "sha256": "635f95c8770d6eea62f0f94c68ec153e3e8d9dfd9bb0f70f347c24c0e45cab34"
+    },
+    {
+      "path": "deposit/RIGHTS_AND_LICENSE.md",
+      "bytes": 1282,
+      "sha256": "ccdb85adad48db5e82475173c6848d97f9b77106b129f7322f7955efcf7ac8be"
+    },
+    {
+      "path": "epg-app.edff804912aedf94.mjs",
+      "bytes": 10824,
+      "sha256": "edff804912aedf94cafcc6521e328d1beea5f765821534a3e644ab419d9bb62b"
+    },
+    {
+      "path": "epg-style.49d2140fd042ec84.css",
+      "bytes": 11362,
+      "sha256": "49d2140fd042ec842dc76f7d53faf74fd6eaa20555b0b26a239e679da9211469"
+    },
+    {
+      "path": "index.html",
+      "bytes": 13206,
+      "sha256": "4908319467ca36eec4d1be456c4ef204856371fa00e300fea6e97250d76ed496"
+    },
+    {
+      "path": "research/LICENSE.md",
+      "bytes": 2388,
+      "sha256": "861f4d6aea9689b1ea0b6beb6b9ac5cf91ad663f6cff21919e2fa623e8753397"
+    },
+    {
+      "path": "research/LICENSES/PolyForm-Noncommercial-1.0.0.md",
+      "bytes": 4563,
+      "sha256": "c0ea4a896d2c8c394b29f9427589996db826cd501c512279ff0ed3ef48fabbe5"
+    },
+    {
+      "path": "research/LICENSES/README.md",
+      "bytes": 590,
+      "sha256": "b40a5102d647d80b138d08bdbbc988eded833e4555d4583451b7377e4601777e"
+    },
+    {
+      "path": "research/NOTICE",
+      "bytes": 366,
+      "sha256": "fc2ca302a564b28fb53c21bf814aa181f7b4a161e4570c3b65aa338180de9346"
+    },
+    {
+      "path": "research/core/math.mjs",
+      "bytes": 9587,
+      "sha256": "875d18184d3997c74818f48375ff50f54a3c7f73747dfc18a90e67bfe85aa483"
+    },
+    {
+      "path": "research/docs/CERTIFICATE.md",
+      "bytes": 5355,
+      "sha256": "147ebca0c472b24c934a1b70d9398a9e8d7c371ffc38f21a31bb72e8278f34fd"
+    },
+    {
+      "path": "research/docs/INQUIRY.md",
+      "bytes": 19627,
+      "sha256": "423cd7783cd074309f3f2a5ae0fef4d9e3b2c9dd57c4f7fdf678a2b7eea7f0bf"
+    },
+    {
+      "path": "research/docs/INSTRUMENT.md",
+      "bytes": 7008,
+      "sha256": "61cf783c2257277d627801ccc9e4e6910a7f4c231001f1ea26df58b73e7ef885"
+    },
+    {
+      "path": "research/docs/PARITY_SHARP.md",
+      "bytes": 5943,
+      "sha256": "ce6246df8559a5520e813d0c184656de037c7b2caefdac8e303c9ea54bc74fc0"
+    },
+    {
+      "path": "research/fixtures/inquiry/adaptive.json",
+      "bytes": 941,
+      "sha256": "ce025530c9c0ab074a237e4d2dfe20d9f6a06083139f576eef08b8184080d805"
+    },
+    {
+      "path": "research/fixtures/inquiry/binary.json",
+      "bytes": 377,
+      "sha256": "560ea7d5c2d259ccdadfced7640861216045f881d16b3a215d372fbf352bc725"
+    },
+    {
+      "path": "research/fixtures/inquiry/impossible.json",
+      "bytes": 518,
+      "sha256": "767d0bc1558509ff9c3bd7bc9fad193a061b700e0768795c8345096c98e5b7aa"
+    },
+    {
+      "path": "research/fixtures/inquiry/inconsistent.json",
+      "bytes": 406,
+      "sha256": "d3c6d3016bfca0274936b85ec3f97ea0f0a4d3798a3db1d411930893138f772f"
+    },
+    {
+      "path": "research/fixtures/inquiry/twin-calibration.json",
+      "bytes": 1139,
+      "sha256": "67ce8bf365880ca046676bb37148c0909d604591f19bf411198c24cf9d15d87c"
+    },
+    {
+      "path": "research/fixtures/inquiry/xor.json",
+      "bytes": 666,
+      "sha256": "db42ac379266a9dce188a9d5abcb864dfffa164caf57129d09eaecf48589de71"
+    },
+    {
+      "path": "research/formal/Certificate.lean",
+      "bytes": 7265,
+      "sha256": "3dcecc672f9cfaed7ab692994731bd101d9e96d10345bb77bd71c77b3d299522"
+    },
+    {
+      "path": "research/inquiry/adaptive.mjs",
+      "bytes": 6394,
+      "sha256": "127ef4e18be599a5170b0c0b2831f5a63da5731ede447a5de52e68385e888908"
+    },
+    {
+      "path": "research/inquiry/index.mjs",
+      "bytes": 3613,
+      "sha256": "eeabb8759d92609417e00731d8a5d4d841536960a30c9bbd6bc9bda7a0bfccde"
+    },
+    {
+      "path": "research/inquiry/model.mjs",
+      "bytes": 5161,
+      "sha256": "b67cf6e704c3a2a4614e5ed22fbd268fb456b66050e9bfa361052f5210d15646"
+    },
+    {
+      "path": "research/inquiry/nonadaptive.mjs",
+      "bytes": 5375,
+      "sha256": "fc3d76cc6b9c1ca77aecb7f6c7f5540c2ed159fa206f5de7bafea5efcc494fc9"
+    },
+    {
+      "path": "research/quantum/density.mjs",
+      "bytes": 7290,
+      "sha256": "0f296578e3edc1cc0f9b125a9bd90f9919325fc1b30afc52db453234817dba34"
+    },
+    {
+      "path": "research/quantum/instrument.mjs",
+      "bytes": 6806,
+      "sha256": "67f50bda98e6d673084579ec934969fd307efd2fe1db63ca910ab3a5cbd1a531"
+    },
+    {
+      "path": "research/research/certificate.mjs",
+      "bytes": 14148,
+      "sha256": "2dda7bb4a1c4f0e538ce553a463c931839425deb3e3c48f7b68a0e950551efbc"
+    },
+    {
+      "path": "research/research/parity-sharp.mjs",
+      "bytes": 5957,
+      "sha256": "e060770dbdbbcb4b33289005a9cc41f79aa03db80ac2391ec7cc19897be0014c"
+    }
+  ],
+  "manifest_note": "Manifest lists all files except itself. No private repository clone, history, deployment, raw records or peer review claimed.",
+  "zenodo_reserved_doi": "10.5281/zenodo.25822084",
+  "doi_scope": "Reserved DOI, not a claim of prior registration or publication",
+  "public_companion_release_date": "2026-12-31",
+  "manuscript_date": "2026-12-28",
+  "author_orcid": "https://orcid.org/0009-0006-0047-9623"
+}

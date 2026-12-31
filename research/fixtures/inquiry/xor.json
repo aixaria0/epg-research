@@ -1,0 +1,49 @@
+{
+  "schema": "epg-inquiry/1",
+  "histories": [
+    {
+      "id": "h00",
+      "target": 0,
+      "answers": {
+        "a": 0,
+        "b": 0
+      }
+    },
+    {
+      "id": "h01",
+      "target": 1,
+      "answers": {
+        "a": 0,
+        "b": 1
+      }
+    },
+    {
+      "id": "h10",
+      "target": 1,
+      "answers": {
+        "a": 1,
+        "b": 0
+      }
+    },
+    {
+      "id": "h11",
+      "target": 0,
+      "answers": {
+        "a": 1,
+        "b": 1
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "a",
+      "label": "Observe bit A",
+      "cost": 1
+    },
+    {
+      "id": "b",
+      "label": "Observe bit B",
+      "cost": 1
+    }
+  ]
+}

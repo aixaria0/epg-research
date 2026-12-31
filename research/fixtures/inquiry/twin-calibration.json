@@ -1,0 +1,50 @@
+{
+  "schema": "epg-inquiry/1",
+  "histories": [
+    {
+      "id": "world-I",
+      "target": "negative matched-coverage gain",
+      "answers": {
+        "observable_law": "same-64-vector-law",
+        "pair_repeat": "1/25",
+        "triple_exact": "1/30",
+        "direct_oracle": "negative matched-coverage gain"
+      }
+    },
+    {
+      "id": "world-II",
+      "target": "positive matched-coverage gain",
+      "answers": {
+        "observable_law": "same-64-vector-law",
+        "pair_repeat": "1/25",
+        "triple_exact": "1/40",
+        "direct_oracle": "positive matched-coverage gain"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "observable_law",
+      "label": "Full observable report law",
+      "cost": 1
+    },
+    {
+      "id": "pair_repeat",
+      "label": "Repeat exact pair-error calibration",
+      "cost": 1
+    },
+    {
+      "id": "triple_exact",
+      "label": "Exact H-group triple-error calibration",
+      "cost": 5
+    },
+    {
+      "id": "direct_oracle",
+      "label": "Direct independent truth oracle",
+      "cost": 9
+    }
+  ],
+  "observed": {
+    "observable_law": "same-64-vector-law"
+  }
+}
