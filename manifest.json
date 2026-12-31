@@ -146,8 +146,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 1068,
-      "sha256": "f2831d9c8fe7ed04e2aecbbc2eeb58d32d06576363f4fa9b7e3decbf653848b3"
+      "bytes": 1055,
+      "sha256": "c23a422572cfbd1488fdb0786f4d86d83fb605f3f0c3abeb6cc8b434383d1616"
     },
     {
       "path": "LICENSE",
@@ -161,8 +161,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4110,
-      "sha256": "a158b8d62295554f19b40444a3b5b3717de49a91268fc9c8a95767316d8d0e4b"
+      "bytes": 4231,
+      "sha256": "11e54e631def0179ae0599171d5e42c31985f9d639b0b30a5c08fed04bd63f40"
     },
     {
       "path": "RIGHTS_AND_LICENSE.md",
@@ -196,8 +196,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 13206,
-      "sha256": "4908319467ca36eec4d1be456c4ef204856371fa00e300fea6e97250d76ed496"
+      "bytes": 13225,
+      "sha256": "bad68f3c7336fc0a7a87522de94c09c6f503c55097a17cdd89e9530f941aa9e3"
     },
     {
       "path": "research/LICENSE.md",
@@ -321,9 +321,12 @@
     }
   ],
   "manifest_note": "Manifest lists all files except itself. No private repository clone, history, deployment, raw records or peer review claimed.",
-  "zenodo_reserved_doi": "10.5281/zenodo.25822084",
-  "doi_scope": "Reserved DOI, not a claim of prior registration or publication",
+  "doi_scope": "Registered public version DOI for the preprint and exact reproducibility archive; not a peer-review claim.",
   "public_companion_release_date": "2026-12-31",
   "manuscript_date": "2026-12-28",
-  "author_orcid": "https://orcid.org/0009-0006-0047-9623"
+  "author_orcid": "https://orcid.org/0009-0006-0047-9623",
+  "zenodo_version_doi": "10.5281/zenodo.25822084",
+  "zenodo_concept_doi": "10.5281/zenodo.25822083",
+  "zenodo_registered_at": "2026-12-31T05:12:40Z",
+  "public_companion_url": "https://sunaria.si/epg-research/"
 }

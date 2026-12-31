@@ -2,7 +2,7 @@
 
 **Aria Fani · v1.2 · 28 December 2026**
 
-Zenodo reserved DOI: `10.5281/zenodo.25822084`. Registration and DOI resolution follow publication of the saved Zenodo deposit; reservation alone is not publication.
+Published on Zenodo, 31 December 2026: **[v1.2 preprint and reproducibility archive, DOI 10.5281/zenodo.25822084](https://doi.org/10.5281/zenodo.25822084)**. This is a registered, openly accessible research deposit, not a peer-review claim. [Concept DOI](https://doi.org/10.5281/zenodo.25822083).
 
 *When does screening shared sources reduce false acceptance?*
 
@@ -17,7 +17,7 @@ matched-coverage gain interval is `[-1/120, +1/120]`.
 - [Publication manifest](manifest.json)
 - [Rights and source scope](RIGHTS_AND_LICENSE.md)
 
-The static browser companion (`index.html`; Pages URL will be added after verified deployment) provides four executable
+The [live static browser companion](https://sunaria.si/epg-research/) (`index.html`) provides four executable
 research instruments: the six-witness twin mixture and conditional screen-gain
 calculator; fixed/adaptive finite inquiry with incompatibility and impossibility
 witnesses, and a finite certificate accepted by the included JS reference
