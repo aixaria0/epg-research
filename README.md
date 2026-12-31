@@ -29,6 +29,28 @@ model provider. It generates no empirical labels or live data.
 
 ## Reproduce
 
+[Independent public reproducibility workflow](https://github.com/aixaria0/epg-research/actions/workflows/reproduce.yml)
+verifies the full repository manifest, fixed canonical PDF/ZIP SHA-256
+pins, all 162 original tests with no skips, 21-mixture independent reference
+and five mutation detections. A separate required formal job downloads
+the official Lean 4.12.0 Linux compiler and checks its archive SHA-256
+against the original deposit before rerunning the unchanged formal script.
+The companion computational test imports the actual page module and
+checks 101 twin mixtures, finite inquiry/certificates, sharp parity and
+sequential quantum probabilities. This is computational regression coverage,
+not a full browser-layout test or an empirical efficacy study.
+
+Run the same ordinary verification locally with Node.js 24 and Python 3:
+
+```sh
+python3 tools/reproduce_public.py
+node --test tools/companion.test.mjs
+```
+
+For the formal job locally, set `CHECK_LEAN=1` and
+`EPG_LEAN=/absolute/path/to/lean` to the checksum-verified pinned compiler;
+the original instructions below remain authoritative.
+
 Run the application locally using Python 3 from the repository root:
 
 ```sh

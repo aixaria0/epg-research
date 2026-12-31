@@ -140,6 +140,11 @@
   ],
   "files": [
     {
+      "path": ".github/workflows/reproduce.yml",
+      "bytes": 1814,
+      "sha256": "5a9770d3ef4fa7633db4a44041c580bf1282f762b2d5acc23eeb365a1a5a5da8"
+    },
+    {
       "path": ".nojekyll",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
@@ -161,8 +166,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4231,
-      "sha256": "11e54e631def0179ae0599171d5e42c31985f9d639b0b30a5c08fed04bd63f40"
+      "bytes": 5335,
+      "sha256": "6a1c9545b2ae67082ea36bca6d45255db0c806d8b10643dcd44d30b71ff5e84e"
     },
     {
       "path": "RIGHTS_AND_LICENSE.md",
@@ -318,6 +323,16 @@
       "path": "research/research/parity-sharp.mjs",
       "bytes": 5957,
       "sha256": "e060770dbdbbcb4b33289005a9cc41f79aa03db80ac2391ec7cc19897be0014c"
+    },
+    {
+      "path": "tools/companion.test.mjs",
+      "bytes": 2251,
+      "sha256": "bdf20abd3d30f654034a0e8ab2e6035d9d8df486f783e959b78dc08043c2ca5f"
+    },
+    {
+      "path": "tools/reproduce_public.py",
+      "bytes": 4471,
+      "sha256": "8bf3a054ec6fc6b095804b848f65f620606e4efc8b93c81adf721ef67bac396e"
     }
   ],
   "manifest_note": "Manifest lists all files except itself. No private repository clone, history, deployment, raw records or peer review claimed.",
@@ -328,5 +343,10 @@
   "zenodo_version_doi": "10.5281/zenodo.25822084",
   "zenodo_concept_doi": "10.5281/zenodo.25822083",
   "zenodo_registered_at": "2026-12-31T05:12:40Z",
-  "public_companion_url": "https://sunaria.si/epg-research/"
+  "public_companion_url": "https://sunaria.si/epg-research/",
+  "independent_ci": {
+    "workflow": ".github/workflows/reproduce.yml",
+    "ordinary": "Canonical public ZIP and full exact test counts; independent reference and mutation checks; companion module regression tests",
+    "formal": "Required checksum-pinned Lean 4.12.0 official Linux archive and unchanged formal reproduction command; result reported by actual CI run"
+  }
 }

@@ -1,0 +1,48 @@
+name: Independent public reproducibility
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  research:
+    name: Exact archive and 162 research tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.24.0'
+      - run: python3 tools/reproduce_public.py
+      - run: node --test tools/companion.test.mjs
+  formal:
+    name: Exact pinned Lean 4.12.0 and public archive
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.24.0'
+      - name: Retrieve and authenticate official compiler
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --fail --location --proto '=https' --proto-redir '=https' --max-time 600 \
+            --output lean-4.12.0-linux.tar.zst \
+            https://github.com/leanprover/lean4/releases/download/v4.12.0/lean-4.12.0-linux.tar.zst
+          echo '2659fc3bfb3955c118e727346c4d894799c69cfbbc2238f6d625fd4f5ad2d929  lean-4.12.0-linux.tar.zst' | sha256sum -c -
+          tar --zstd -xf lean-4.12.0-linux.tar.zst
+          "$RUNNER_TEMP/lean-4.12.0-linux/bin/lean" --version
+      - name: Reproduce with required formal verification
+        shell: bash
+        run: |
+          set -euo pipefail
+          CHECK_LEAN=1 EPG_LEAN="$RUNNER_TEMP/lean-4.12.0-linux/bin/lean" python3 tools/reproduce_public.py
